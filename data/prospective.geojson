@@ -5,21 +5,6 @@
     {
       "type": "Feature",
       "properties": {
-        "id": "bord-de-pique-pres-de-lege",
-        "nom": "Bord de Pique près de Lège",
-        "commentaire": "Près de Lège, deux grottes indiquées, Pique un peu éloignée de la route."
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.611882,
-          42.881183
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "id": "canyon-darlos",
         "nom": "Canyon d’Arlos",
         "commentaire": "Depuis Arlos, un sentier remonte un torrent raide qui forme un petit canyon, si je ne confonds pas."
