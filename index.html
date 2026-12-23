@@ -1,71 +1,271 @@
 <!doctype html>
-<html lang="fr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Baignades et promenades de rivières et de lacs</title>
-  <meta name="description" content="Lieux personnels de baignade et de promenade au bord des rivières et des lacs des Pyrénées centrales.">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=20260814-3">
-</head>
-<body>
-  <header class="site-header">
-    <h1>Baignades et promenades de rivières et de lacs</h1>
-    <nav class="page-nav" aria-label="Sections">
-      <a class="nav-button active" href="index.html" aria-current="page">Lieux connus</a>
-      <a class="nav-button" href="prospective.html">Prospective</a>
-    </nav>
-    <div class="header-actions">
-      <p id="result-count" class="result-count" aria-live="polite"></p>
-      <button id="reset-filters" class="reset-button" type="button">Réinitialiser</button>
-    </div>
-  </header>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baignades et promenades de rivières et de lacs</title>
+<link crossorigin="anonymous" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#203e34;background:#faf9f3;font:14px/1.45 system-ui,sans-serif;--green:#195744;--line:#daddd2}body,aside{display:flex;flex-direction:column;height:100dvh}header,nav,.row,footer,.entry{display:flex;align-items:center;gap:12px}header{padding:18px 2%;gap:18px}h1,h2{font:normal clamp(23px,2.1vw,38px)/1.15 Georgia;margin:0 auto 0 0;letter-spacing:-.03em}h2{font-size:25px}button,a,input,select,textarea{font:inherit;color:inherit}button,a{cursor:pointer;background:none;border:0;text-decoration:none;padding:8px;border-radius:6px;font-weight:550}button:hover,a:hover,.entry:hover{background:#e8eee5}.primary,nav a.active{background:var(--green);color:white;padding:11px 16px}.primary:hover{background:#103d30}nav{gap:3px;border:1px solid var(--line);border-radius:8px;padding:3px}nav a,nav a.active{padding:8px 13px}small,.sub,footer{font-size:12px;color:#586e62}.grow{flex:1}
+#filters{display:grid;grid-template-columns:repeat(6,1fr);padding:16px 1%;border-block:1px solid var(--line);background:#f1f3eb}.filter{padding:0 1.15vw;min-width:0}.filter+.filter{border-left:1px solid var(--line)}.filter b{font-size:14px}.scale{height:31px;position:relative;touch-action:none;cursor:pointer;margin:1px 9px}.scale:before,.bar{content:'';position:absolute;top:14px;height:4px;background:#ccd5ca;border-radius:4px;width:100%}.bar{background:var(--green)}.knob,.tick{position:absolute;top:16px;transform:translate(-50%,-50%);border-radius:50%;background:#faf9f3;width:8px;height:8px;border:1px solid #97a89d;padding:0}.knob{width:17px;height:17px;border:3px solid var(--green);box-shadow:0 1px 3px #18332633}.knob:focus-visible{outline:3px solid #bc772c;z-index:3}.range{font-size:12px;color:var(--green);display:flex;justify-content:space-between;gap:3px}.num{font-size:12px;color:#386b54;margin-left:auto}
+main{flex:1;min-height:0;display:grid;grid-template-columns:1fr clamp(305px,25vw,415px)}#map{background:#dfebdd;isolation:isolate}aside{height:auto;min-height:0;border-left:1px solid var(--line)}.pad{padding:18px}.scroll{overflow:auto;flex:1}.entry{width:100%;text-align:left;border-top:1px solid var(--line);border-radius:0;padding:13px 18px;font:18px Georgia}.entry small{display:block;font:12px system-ui;margin-top:5px}.dot{display:inline-block;width:13px;height:13px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px #253c3140;flex:none}.pin{display:grid;place-items:center;width:30px;height:30px;background:var(--c);transform:rotate(-45deg);border-radius:50% 50% 50% 0;border:2px solid white;box-shadow:0 1px 4px #14292099}.pin span{transform:rotate(45deg);font:bold 13px system-ui;color:#172c24;text-shadow:0 0 3px white,0 0 4px white}.leaflet-marker-icon:hover,.selected{filter:drop-shadow(0 0 4px #102f26)}footer{border-top:1px solid var(--line);padding:8px 2%;flex-wrap:wrap;gap:8px}footer button{padding:5px}.legend{display:flex;align-items:center;gap:6px}.legend i{width:9px;height:9px;margin-right:2px}.badge{background:#f2e6cb;color:#765421;font:11px system-ui;padding:3px 6px;border-radius:4px}.notice{padding:9px 16px;background:#f3eddf;color:#6d5028;font-size:12px}.notice button{text-decoration:underline;padding:2px}p{white-space:pre-wrap;overflow-wrap:anywhere}dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13px}dd{margin:0;font-weight:600}.entry span,.pad{overflow-wrap:anywhere}label{display:block;font-weight:600;font-size:13px;margin:10px 0 4px}input,select,textarea{width:100%;padding:8px;border-radius:5px;border:1px solid #b8c5b9;background:white;min-width:0}textarea{resize:vertical}.danger{color:#973823}.pick{cursor:crosshair!important}#filters[hidden],[hidden]{display:none!important}.leaflet-tooltip{font:14px system-ui}
+@media(max-width:1100px){header{flex-wrap:wrap;gap:8px}#filters{grid-template-columns:repeat(3,1fr);row-gap:12px}.filter{padding:0 14px}h1{font-size:22px}header svg{width:45px}nav a,nav a.active{padding:6px}.legend{font-size:11px}}
+@media(max-width:800px){body{height:auto}header{padding:12px}h1{flex:1;min-width:75%}nav{margin-right:auto}main{display:flex;flex-direction:column}#map{height:52dvh;min-height:320px}aside{min-height:260px}#filters{grid-template-columns:repeat(2,1fr);padding:10px 0;row-gap:8px}.filter b{font-size:13px}.range{font-size:11px}.filter{padding:0 10px}.legend{flex-wrap:wrap}footer{padding:12px}.primary{padding:9px}nav{font-size:13px}.scroll{overflow:visible}.num{font-size:11px}.filter .row{gap:2px}}
 
-  <section class="filters" aria-label="Filtres">
-    <div class="filter-group">
-      <div class="filter-heading"><label for="beaute">Beauté</label><strong id="beaute-value">1+</strong></div>
-      <input id="beaute" type="range" min="1" max="4" value="1" step="1">
-      <div class="range-ends"><span>ordinaire</span><span>magnifique</span></div>
-    </div>
-    <div class="filter-group">
-      <div class="filter-heading"><label for="fraicheur">Fraîcheur</label><strong id="fraicheur-value">1+</strong></div>
-      <input id="fraicheur" type="range" min="1" max="4" value="1" step="1">
-      <div class="range-ends"><span>exposé</span><span>très frais</span></div>
-    </div>
-    <div class="filter-group">
-      <div class="filter-heading"><label for="tranquillite">Tranquillité</label><strong id="tranquillite-value">1+</strong></div>
-      <input id="tranquillite" type="range" min="1" max="4" value="1" step="1">
-      <div class="range-ends"><span>fréquenté</span><span>désert</span></div>
-    </div>
-    <div class="filter-group">
-      <div class="filter-heading"><label for="baignabilite">Baignabilité</label><strong id="baignabilite-value">1+</strong></div>
-      <input id="baignabilite" type="range" min="1" max="4" value="1" step="1">
-      <div class="range-ends"><span>médiocre</span><span>excellente</span></div>
-    </div>
-    <div class="filter-group">
-      <div class="filter-heading"><label for="facilite_acces">Facilité d’accès</label><strong id="facilite_acces-value">1+</strong></div>
-      <input id="facilite_acces" type="range" min="1" max="4" value="1" step="1">
-      <div class="range-ends"><span>malcommode</span><span>immédiat</span></div>
-    </div>
-    <div class="filter-group">
-      <div class="filter-heading"><label for="compatibilite_enfants">Compatibilité enfants</label><strong id="compatibilite_enfants-value">1+</strong></div>
-      <input id="compatibilite_enfants" type="range" min="1" max="4" value="1" step="1">
-      <div class="range-ends"><span>déconseillé</span><span>très adapté</span></div>
-    </div>
-  </section>
-
-  <main class="split-layout">
-    <section class="map-column" aria-label="Carte des baignades"><div id="map"></div></section>
-    <aside id="detail-panel" class="detail-panel">
-      <div class="empty-state">
-        <h2>Choisissez un lieu sur la carte</h2>
-        <p>Cliquez sur un point pour afficher sa fiche. Chaque curseur fixe une note minimale.</p>
-      </div>
-    </aside>
-  </main>
-
-  <footer>Fond cartographique © OpenStreetMap contributors · Carte interactive avec Leaflet.</footer>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="app.js?v=20260814-2"></script>
-</body>
-</html>
+header{padding:7px 1.6%;gap:12px}header svg{height:35px;width:54px}h1{font-size:clamp(20px,1.8vw,28px)}nav a,nav a.active{padding:5px 12px}
+#filters{padding-block:11px}main{grid-template-columns:1fr clamp(335px,29vw,485px)}
+.pad p{font:17px/1.53 Georgia;margin:17px 0}.pad h2{font-size:23px}
+#more{font-size:19px;letter-spacing:2px;color:#51665a;padding:3px 8px}#more.pending:after{content:' •';color:#b35110}
+dialog{background:#faf9f3;color:inherit;border:1px solid var(--line);border-radius:12px;width:min(410px,95vw);padding:22px}
+dialog::backdrop{background:#15291f59}dialog button:not(#close),dialog a{display:block;width:100%;text-align:left;margin:6px 0}
+dialog a{text-decoration:underline}dialog hr{border:0;border-top:1px solid var(--line)}
+button:disabled{opacity:.55;cursor:default}#message{font-size:13px;color:#804015}
+.pin{height:25px;width:25px}.pin:after{content:'';border-radius:50%;width:7px;height:7px;background:#fff9}
+.selected .pin{outline:2px solid #163a30}.selected .pin:after{background:white}
+@media(max-width:800px){main{display:flex}header{gap:4px}header svg{width:37px}header h1{min-width:76%;font-size:19px}#filters{padding-block:6px}#map{height:50dvh}}
+@media(min-width:801px) and (max-width:1350px){.filter b{font-size:13px}.filter .row{gap:4px}.num{white-space:nowrap}}
+@media(max-width:480px){.filter b{font-size:12px}.num{white-space:nowrap}.range{font-size:10px}}
+</style>
+<header>
+<svg width="73" height="48" viewBox="0 0 86 55" fill="none" stroke="#1b5441" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><circle cx="61" cy="14" r="9" stroke="none" fill="#d49b44"/><path d="M2 42 21 18 29 27 44 5 61 29 68 21 84 42M15 26l7-1 3 6 4-4M33 21l8-5 4 6 4-4 6 3M5 45q19-16 42-7t35 7M44 37q14-8 30-3M11 49q13-9 29-5t28 6M22 53q8-5 25-1"/></svg>
+<h1>Baignades et promenades de rivières et de lacs</h1>
+<nav><a href="#lieux">Lieux connus</a><a href="#prospective">Prospective</a></nav>
+<button id="more" title="Gestion du carnet" aria-label="Gestion du carnet" disabled>•••</button>
+</header>
+<section id="filters" aria-label="Filtres"></section>
+<main><div id="map" aria-label="Carte des baignades"></div><aside></aside></main>
+<dialog id="menu">
+<div class="row"><h2>Gestion du carnet</h2><button id="close" aria-label="Fermer">✕</button></div>
+<section id="login">
+<p>La publication est réservée au propriétaire du site.</p>
+<details><summary>Première connexion</summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/settings/personal-access-tokens/new?name=Baignades&amp;target_name=cuisine-des-frontignes&amp;contents=write">Créer un jeton pour les baignades ↗</a>
+<p>Dans « Only select repositories », sélectionnez <b>baignades</b>. Cliquez sur « Add permissions », cochez « Contents », fermez la liste puis choisissez « Read and write » sur la ligne « Contents ». Conservez le jeton dans votre gestionnaire de mots de passe.</p></details>
+<label for="token">Jeton personnel GitHub</label>
+<input id="token" type="password" autocomplete="off" spellcheck="false">
+<p class="sub">Le jeton est envoyé uniquement à GitHub. Il reste en mémoire jusqu’à la déconnexion ou au rechargement de la page.</p>
+<button id="connect" class="primary">Ouvrir le mode édition</button>
+</section>
+<section id="admin" hidden>
+<button id="add">＋ Ajouter une fiche</button>
+<button id="publish" class="primary">Publier mes baignades</button>
+<p class="sub">La publication rend publiques toutes les fiches des deux cartes, y compris les lieux à prospecter et les notes libres.</p>
+<hr><button id="restore">Importer une sauvegarde</button><input id="file" type="file" accept=".json" hidden>
+<button id="discard">Abandonner les modifications locales</button>
+<button id="logout">Quitter le mode édition</button>
+</section>
+<p id="message" role="status"></p><hr>
+<button id="backup">Exporter le carnet</button>
+<button id="legacy" hidden>Récupérer mes anciennes fiches locales</button>
+</dialog>
+<script crossorigin="anonymous" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+'use strict';
+(()=>{
+const $=s=>document.querySelector(s), panel=$('aside'),key='frontignes.baignades.v1';
+const scales=[
+['Beauté','Ordinaire','Agréable','Très beau','Magnifique'],
+['Fraîcheur','Exposé','Peu frais','Frais','Très frais'],
+['Tranquillité','Fréquenté','Assez fréquenté','Peu fréquenté','Désert'],
+['Baignabilité','Médiocre','Passable','Bonne','Excellente'],
+['Facilité d’accès','Malcommode','Peu aisé','Facile','Immédiat'],
+['Compatibilité enfants','Déconseillé','Peu adapté','Adapté','Très adapté']];
+const colors=['#e8f3fb','#cfe6f6','#acd4ed','#82bee2','#559fd0','#2f7eb8','#145b91','#08345f'];
+let records=[],project,ranges,draft,marker,selected;
+let access='',revision='',dirty=false,busy=false;
+const cache='baignades.edition.v2',menu=$('#menu');
+function state(){
+ $('#admin').hidden=!access;$('#login').hidden=!!access;
+ $('#publish').disabled=!dirty||busy;$('#discard').disabled=!dirty||busy;
+ $('#more').classList.toggle('pending',dirty);
+ $('#more').title=dirty?'Modifications à publier':'Gestion du carnet';
+}
+function save(rows){
+ if(!access||busy)return false;
+ try{localStorage.setItem(cache,JSON.stringify({revision,rows}));records=rows;dirty=true;state();return true}
+ catch{alert('Échec de la sauvegarde locale.');return false}
+}
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const map=L.map('map',{minZoom:3}).setView([42.923,.68],10), layer=L.layerGroup().addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+new ResizeObserver(()=>map.invalidateSize()).observe($('#map'));
+const total=x=>x.r.reduce((a,b)=>a+b,0);
+function color(x){
+ if(!x.r.length)return '#6091b5';
+ const scores=records.filter(y=>y.r.length).map(total),v=total(x);
+ const rank=scores.filter(n=>n<v).length+(scores.filter(n=>n===v).length-1)/2;
+ return colors[scores.length===1?4:Math.min(7,Math.floor(rank*8/(scores.length-1)))]
+}
+const icon=(c,n='•',active=false)=>L.divIcon({className:active?'selected':'',html:'<div class="pin" style="--c:'+c+'"></div>',iconSize:[25,30],iconAnchor:[12,30]});
+function reset(){
+ ranges=scales.map(()=>[1,4]);$('#filters').innerHTML='';
+ scales.forEach(([name,...labels],i)=>{
+ const f=document.createElement('div');f.className='filter';$('#filters').append(f);
+ f.innerHTML='<div class="row"><b>'+name+'</b><span class="num"></span></div><div class="scale"><div class="bar"></div>'+labels.map((l,j)=>'<i class="tick" title="'+l+'" style="left:'+j*100/3+'%"></i>').join('')+'<button class="knob" role="slider" aria-label="'+name+' minimum"></button><button class="knob" role="slider" aria-label="'+name+' maximum"></button></div><div class="range"></div>';
+ const s=f.querySelector('.scale'),knobs=s.querySelectorAll('button'),r=ranges[i];
+ function paint(){
+ const [a,b]=r;f.querySelector('.num').textContent=a===b?a:a+' – '+b;
+ f.querySelector('.range').innerHTML=a===b?esc(labels[a-1]):'<span>'+esc(labels[a-1])+'</span><span>'+esc(labels[b-1])+'</span>';
+ Object.assign(s.firstChild.style,{left:(a-1)*100/3+'%',width:(b-a)*100/3+'%'});
+ knobs.forEach((k,j)=>{k.style.left=(r[j]-1)*100/3+'%';k.style.marginLeft=a===b?(j?4:-4)+'px':'0';k.title=labels[r[j]-1];for(const [attr,v] of Object.entries({valuemin:j?a:1,valuemax:j?4:b,valuenow:r[j],valuetext:k.title}))k.setAttribute('aria-'+attr,v)})
+ }
+ function change(j,v){r[j]=j?Math.max(r[0],Math.min(4,v)):Math.min(r[1],Math.max(1,v));paint();if(!draft)list()}
+ let j,start;
+ const pos=e=>Math.round((e.clientX-s.getBoundingClientRect().left)*3/s.clientWidth)+1;
+ s.onpointerdown=e=>{s.setPointerCapture(e.pointerId);start=r[0]===r[1]?r[0]:null;let v=pos(e);j=v<(r[0]+r[1])/2?0:1;change(j,v)};
+ s.onpointermove=e=>{if(s.hasPointerCapture(e.pointerId)){let v=pos(e);if(start!==null){j=v<start?0:1;r[1-j]=start}change(j,v)}};
+ knobs.forEach((k,j)=>k.onkeydown=e=>{const v={ArrowLeft:r[j]-1,ArrowRight:r[j]+1,ArrowDown:r[j]-1,ArrowUp:r[j]+1,Home:1,End:4}[e.key];if(v){e.preventDefault();change(j,v)}});paint()
+ })
+}
+function visible(){return records.filter(x=>project?!x.r.length:x.r.length&&x.r.every((v,i)=>v>=ranges[i][0]&&v<=ranges[i][1]))}
+function pins(rows){layer.clearLayers();rows.forEach(x=>{
+ const pin=L.marker([x.lat,x.lng],{icon:icon(color(x),x.r[2]||'•',x===selected),title:x.name,alt:x.name,riseOnHover:true,zIndexOffset:x===selected?1000:0}).addTo(layer);
+ pin.bindTooltip(esc(x.name),{direction:'top',offset:[0,-35]}).on('click',()=>detail(x))
+})}
+function fit(rows){if(rows.length)map.fitBounds(rows.map(x=>[x.lat,x.lng]),{padding:[40,45],maxZoom:11,animate:false})}
+function clearEdit(){draft=null;if(marker)marker.remove();marker=null;$('#map').classList.remove('pick');$('#filters').inert=false;$('#add').disabled=false;$('#more').disabled=false}
+function list(){
+ clearEdit();selected=null;const rows=visible();pins(rows);
+ panel.innerHTML='<div class="row pad"><h2>'+rows.length+(rows.length===1?' lieu':' lieux')+'</h2><button id="fit">Recadrer</button>'+(project?'':'<button id="reset">Réinitialiser</button>')+'</div><div class="scroll">'+rows.map(x=>'<button class="entry"><i class="dot" style="--c:'+color(x)+'"></i><span>'+esc(x.name)+'<small>'+(project?'À prospecter':'Beauté '+x.r[0]+'/4 · Baignabilité '+x.r[3]+'/4')+'</small></span></button>').join('')+(rows.length?'':'<p class="pad">'+(records.some(x=>!!x.r.length!==project)?'Aucun résultat pour ces critères.':(project?'Aucun lieu à prospecter pour le moment.':'Aucune baignade pour le moment.'))+'</p>')+'</div>'+(records.some(x=>x.demo)?'<div class="notice">Les exemples sont fictifs. <button id="purge">Retirer tous les exemples</button></div>':'');
+ $('#fit').onclick=()=>fit(rows);if(!project)$('#reset').onclick=()=>{reset();list();fit(visible())};
+ panel.querySelectorAll('.entry').forEach((el,i)=>el.onclick=()=>detail(rows[i]));
+ if($('#purge'))$('#purge').onclick=()=>{if(confirm('Retirer les exemples des deux cartes ? Vos fiches seront conservées.')&&save(records.filter(x=>!x.demo)))list()}
+}
+function detail(x){
+ selected=x;pins(visible());map.panTo([x.lat,x.lng]);
+ panel.innerHTML='<div class="scroll pad"><button id="back">← Retour à la liste</button><br><br>'+(x.demo?'<span class="badge">Exemple fictif</span>':'')+'<h2 style="margin:12px 0">'+esc(x.name)+'</h2><small>'+x.lat.toFixed(5)+', '+x.lng.toFixed(5)+'</small><p>'+esc(x.note)+'</p><dl>'+x.r.map((v,i)=>'<dt>'+scales[i][0]+'</dt><dd>'+v+'/4 · '+scales[i][v]+'</dd>').join('')+'</dl><button id="edit" class="primary">'+(project?'Modifier ou noter':'Modifier')+'</button> <button class="danger" id="remove">Supprimer</button></div>';
+ $('#back').onclick=list;if(!access){$('#edit').remove();$('#remove').remove()}else $('#edit').onclick=()=>edit(x);if(access)$('#remove').onclick=()=>{if(confirm('Supprimer « '+x.name+' » ?')&&save(records.filter(y=>y!==x)))list()};
+ if(innerWidth<=800)panel.scrollIntoView()
+}
+function place(lat,lng){
+ if(marker)marker.remove();marker=L.marker([lat,lng],{icon:icon('#7fc9bc','＋'),draggable:true}).addTo(map);
+ $('#coords').value=lat.toFixed(6)+', '+lng.toFixed(6);$('#coords').setCustomValidity('');
+ marker.on('dragend',()=>{let p=marker.getLatLng().wrap();place(p.lat,p.lng)})
+}
+map.on('click',e=>{if(draft){const p=e.latlng.wrap();place(p.lat,p.lng)}});
+function edit(x){if(!access)return;
+ draft=x||{};layer.clearLayers();$('#map').classList.add('pick');$('#filters').inert=true;$('#add').disabled=true;$('#more').disabled=true;
+ panel.innerHTML='<form class="scroll pad"><div class="row"><h2>'+(x?'Modifier la fiche':'Nouveau lieu')+'</h2><button type="button" id="cancel">Annuler</button></div><label for="name">Nom du lieu</label><input id="name" required maxlength="200" value="'+esc(x?.name||'')+'"><label for="status">Statut</label><select id="status"><option>Lieu connu</option><option>À prospecter</option></select><label for="coords">Lieu · cliquez sur la carte</label><input id="coords" required placeholder="Latitude, longitude"><small>Ou collez les coordonnées en degrés décimaux.</small><div id="ratings">'+scales.map(([name,...labels],i)=>'<label for="r'+i+'">'+name+'</label><select required id="r'+i+'"><option value="">Choisir un niveau</option>'+labels.map((l,j)=>'<option value="'+(j+1)+'" '+(x?.r[i]===j+1?'selected':'')+'>'+(j+1)+' · '+esc(l)+'</option>').join('')+'</select>').join('')+'</div><label for="note">Notes libres</label><textarea rows="4" id="note">'+esc(x?.note||'')+'</textarea><button class="primary" style="width:100%;margin-top:10px">Enregistrer le brouillon</button></form>';
+ const status=$('#status'),coords=$('#coords');status.selectedIndex=+project;
+ status.onchange=()=>{$('#ratings').hidden=!!status.selectedIndex;panel.querySelectorAll('#ratings select').forEach(el=>el.disabled=!!status.selectedIndex)};status.onchange();
+ if(x)place(x.lat,x.lng);
+ $('#cancel').onclick=()=>{list();if(x)detail(x)};
+ const parse=()=>{const parts=coords.value.trim().split(/[,;\s]+/);return parts.length===2&&parts.every(Boolean)?parts.map(Number):[]};
+ coords.oninput=()=>coords.setCustomValidity('');coords.onchange=()=>{const [a,b]=parse();if(validPos(a,b)){place(a,b);map.panTo([a,b])}};
+ $('form').onsubmit=e=>{
+ e.preventDefault();const [lat,lng]=parse();if(!validPos(lat,lng)){coords.setCustomValidity('Choisissez un lieu sur la carte.');coords.reportValidity();return}
+ const name=$('#name').value.trim();if(!name){$('#name').focus();return}
+ const r=status.selectedIndex?[]:scales.map((_,i)=>+$('#r'+i).value);
+ if(x?.r.length&&!r.length&&!confirm('Repasser en prospective effacera les six notes. Continuer ?'))return;
+ const y={name,lat,lng,r,note:$('#note').value,id:x?.id||crypto.randomUUID()};
+ if(save(x?records.map(z=>z===x?y:z):[y,...records])){history.replaceState(null,'',r.length?'#lieux':'#prospective');page();detail(y)}
+ };
+ if(innerWidth<=800)$('#map').scrollIntoView()
+}
+function validPos(a,b){return Number.isFinite(a)&&Number.isFinite(b)&&Math.abs(a)<=85&&Math.abs(b)<=180}
+function page(){
+ project=location.hash==='#prospective';document.querySelectorAll('nav a').forEach((a,i)=>a.classList.toggle('active',i===+project));
+ $('#filters').hidden=project;
+ reset();list();map.invalidateSize();fit(visible())
+}
+const api='https://api.github.com',path='/repos/cuisine-des-frontignes/baignades/contents/carnet.json';
+const msg=t=>$('#message').textContent=t;
+function clean(rows){
+ if(!Array.isArray(rows))throw Error();
+ return rows.filter(x=>!x.demo).map(({id,name,lat,lng,r,note})=>{
+ if(typeof name!=='string'||typeof id!=='string'||typeof note!=='string'||!validPos(lat,lng)||!Array.isArray(r)||![0,6].includes(r.length)||!r.every(v=>Number.isInteger(v)&&v>=1&&v<=4))throw Error();
+ return {id,name,lat,lng,r,note}
+ })
+}
+function download(rows){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(rows,null,2)],{type:'application/json'}));a.download='baignades-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+function local(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}}
+function lock(on){
+ busy=on;menu.querySelectorAll('button').forEach(b=>b.disabled=on);state()
+}
+async function github(url,token,body){
+ const res=await fetch(api+url,{method:body?'PUT':'GET',headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','Content-Type':'application/json'},cache:'no-store',redirect:'error',credentials:'omit',body:body?JSON.stringify(body):undefined});
+ if(res.status===403){
+  const detail=await res.json().catch(()=>({}));
+  const err=Error('403');
+  err.operation=body?'Publication':url==='/user'?'Connexion':'Lecture du carnet';
+  err.reason=String(detail.message||'').replace(/github_pat_[a-z0-9_]+/gi,'[masqué]').slice(0,300);
+  err.limited=res.headers.get('x-ratelimit-remaining')==='0'||/rate limit/i.test(err.reason);
+  err.writing=!!body;
+  throw err
+ }
+ if(!res.ok)throw Error(String(res.status));return res.json()
+}
+async function read(token){
+ const file=await github(path+'?ref=main',token);
+ const bytes=Uint8Array.from(atob(file.content),c=>c.charCodeAt(0));
+ return {revision:file.sha,rows:clean(JSON.parse(new TextDecoder().decode(bytes)))}
+}
+function report(err){
+ if(err.message==='403'){
+  const cause=err.limited?'Limite temporaire de GitHub atteinte. Réessayez plus tard.':
+   /resource not accessible|write access|permission/i.test(err.reason)?
+   'Vérifiez que le jeton autorise le dépôt baignades et que Contents est réglé sur Read and write.':
+   'GitHub a refusé la demande.';
+  msg(err.operation+' (403) — '+cause+(err.writing?' Votre brouillon reste enregistré dans ce navigateur.':'')+(err.reason?'\nGitHub — '+err.reason:''));
+  return
+ }
+ msg(({'401':'Jeton refusé ou expiré.','404':'Dépôt ou fichier inaccessible.','409':'La version en ligne a changé. Exportez votre brouillon avant de recharger.','422':'GitHub a refusé la mise à jour. Vérifiez la version du carnet.'})[err.message]||'Opération non confirmée. Vérifiez la connexion et la version en ligne.')
+}
+$('#more').onclick=()=>{msg(dirty?'Brouillon enregistré sur cet appareil, en attente de publication.':'');menu.showModal()};
+$('#close').onclick=()=>menu.close();
+menu.oncancel=e=>{if(busy)e.preventDefault()};
+menu.onclose=()=>$('#token').value='';
+$('#token').onkeydown=e=>{if(e.key==='Enter')$('#connect').click()};
+$('#connect').onclick=async()=>{
+ const token=$('#token').value.trim();$('#token').value='';
+ if(!token.startsWith('github_pat_'))return msg('Utilisez un jeton GitHub à permissions fines.');
+ lock(true);msg('Vérification auprès de GitHub…');
+ try{
+ const user=await github('/user',token);
+ if(user.id!==275013097)return msg('Ce compte ne possède pas le carnet.');
+ const source=await read(token),saved=local(cache);
+ let rows=source.rows;
+ if(saved&&saved.revision!==source.revision){
+ if(!confirm('Une version plus récente est en ligne. Télécharger le brouillon local avant de reprendre la version publiée ?')){msg('Connexion annulée. Le brouillon reste intact.');return}
+ download(saved.rows);localStorage.removeItem(cache)
+ }else if(saved){rows=clean(saved.rows);dirty=true}
+ access=token;revision=source.revision;records=rows;page();msg(dirty?'Brouillon local retrouvé.':'Mode édition activé.')
+ }catch(err){report(err)}finally{lock(false)}
+};
+$('#publish').onclick=async()=>{
+ if(!access||!dirty||busy||!confirm('Publier les deux cartes avec '+records.length+' fiche(s) au total ? Leurs coordonnées et leurs notes seront publiques sur GitHub.'))return;
+ lock(true);msg('Publication en cours…');
+ try{
+ const bytes=new TextEncoder().encode(JSON.stringify(clean(records),null,2)+'\n');
+ let raw='';for(const byte of bytes)raw+=String.fromCharCode(byte);
+ const out=await github(path,access,{message:'Actualiser le carnet de baignades',branch:'main',sha:revision,content:btoa(raw)});
+ revision=out.content.sha;dirty=false;localStorage.removeItem(cache);msg('GitHub a enregistré les fiches. La carte publique sera mise à jour après le déploiement.')
+ }catch(err){report(err)}finally{lock(false)}
+};
+$('#discard').onclick=async()=>{
+ if(!access||!confirm('Abandonner ce brouillon et reprendre les données de GitHub ?'))return;
+ lock(true);
+ try{const source=await read(access);localStorage.removeItem(cache);dirty=false;revision=source.revision;records=source.rows;page();msg('Version GitHub restaurée.')}catch(err){report(err)}finally{lock(false)}
+};
+$('#logout').onclick=()=>{access='';location.reload()};
+window.addEventListener('pagehide',()=>{access='';$('#token').value=''});
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
+$('#add').onclick=()=>{menu.close();edit()};
+$('#backup').onclick=()=>download(records);
+$('#legacy').hidden=!local(key)?.length;
+$('#legacy').onclick=()=>download(local(key));
+$('#restore').onclick=()=>$('#file').click();
+$('#file').onchange=async e=>{
+ const f=e.target.files[0];if(!access||!f)return;e.target.value='';
+ try{const rows=clean(JSON.parse(await f.text()));
+ if(confirm('Remplacer le brouillon des deux cartes par '+rows.length+' fiche(s), hors exemples ?')&&save(rows)){page();msg('Import enregistré en brouillon.')}
+ }catch{msg('Sauvegarde invalide.')}
+};
+async function init(){
+ try{
+ const res=await fetch('carnet.json',{cache:'no-store'});if(!res.ok)throw Error();
+ records=clean(await res.json());window.onhashchange=page;page();state()
+ }catch{panel.innerHTML='<p class="pad">Le carnet est inaccessible. <button id="retry">Réessayer</button></p>';$('#retry').onclick=init}
+}
+init()
+})();
+</script></html>

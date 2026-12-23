@@ -1,0 +1,472 @@
+[
+  {
+    "id": "acces-ger-lacus",
+    "name": "Accès au Ger près de Laçus",
+    "lat": 42.9402,
+    "lng": 0.8082,
+    "r": [
+      2,
+      3,
+      3,
+      2,
+      4,
+      4
+    ],
+    "note": "Se garer au point 42.9393, 0.8093 (sur la route du pont de l'Oule à Laçus, faire 1,5km et se garer à droite dans un virage). On descend en 100m à une rivière, où un espace assez grand, plat et ombragé est accessible. On peut se tremper les pieds et même se baigner dans quelques vasques, l'eau coule pas mal. Il y a des traces d'occupation par des campeurs, mais c'est assez grand pour ne pas se marcher sur les pieds si on est plusieurs."
+  },
+  {
+    "id": "acces-ger-sengouagnet",
+    "name": "Accès au Ger à Sengouagnet",
+    "lat": 42.9818,
+    "lng": 0.79202,
+    "r": [
+      2,
+      3,
+      3,
+      2,
+      2,
+      2
+    ],
+    "note": "Se garer juste avant le hameau du bout du pont à Sengouagnet, puis prendre le pont et le chemin partant à droite, qui longe la rivière. On peut descendre à plusieurs endroits, mais il y a peu d'espace, pas vraiment de grande berge. Tout au fond, en revanche, il est plus aisé d'accéder à la rivière et la berge s'élargit, mais l'accès n'est pas évident, il y a des fils autour."
+  },
+  {
+    "id": "acces-ourse-esbareich",
+    "name": "Accès à l’Ourse près d’Esbareich",
+    "lat": 42.9455,
+    "lng": 0.5651,
+    "r": [
+      2,
+      4,
+      4,
+      2,
+      1,
+      2
+    ],
+    "note": "Si l'on se gare vers 42.9455, 0.5664, on peut trouver des sentes qui descendent vers l'ourse de Sost. C'est à peu près à ce niveau que se trouve une grande vasque où l'on peut vraiment se baigner, dans un beau paysage boisé franchement désert. Ce n'est pas évident à trouver en partant de là toutefois.\nSinon, pour faire la balade de rivière, on peut se garer à 42.9529, 0.5673, à la sortie de Mauléon-Barousse, et de là rejoindre facilement la rivière, puis la remonter. Joli mais un peu ardu par endroits."
+  },
+  {
+    "id": "acces-ourse-mairie-izaourt",
+    "name": "Accès à l’Ourse derrière la mairie d’Izaourt",
+    "lat": 43.0165,
+    "lng": 0.60112,
+    "r": [
+      1,
+      2,
+      3,
+      1,
+      4,
+      4
+    ],
+    "note": "Petit coin de rivière derrière la mairie d'Izaourt, toujours vu sans personne (mais il y a une vieille pénible qui habite juste derrière). Il y a un saule pour faire de l'ombre et on peut se tremper les pieds, en revanche pas vraiment se baigner davantage."
+  },
+  {
+    "id": "bord-garonne-seilhan",
+    "name": "Bord de Garonne depuis Seilhan",
+    "lat": 43.05886,
+    "lng": 0.56188,
+    "r": [
+      2,
+      2,
+      3,
+      2,
+      3,
+      2
+    ],
+    "note": "Se garer au bout d'un chemin à 43.0605, 0.5641. De là, on descend à pied par un chemin assez raide mais court, et on arrive à de grandes prairies longeant la Garonne. En continuant un peu, on trouve des berges caillouteuses et ombragées, mais il y a aussi souvent des vaches. La Garonne est baignable mais souvent un peu haute, avec des courants, à cet endroit."
+  },
+  {
+    "id": "bord-riviere-augirein",
+    "name": "Bord de rivière à Augirein",
+    "lat": 42.9298,
+    "lng": 0.9157,
+    "r": [
+      2,
+      2,
+      3,
+      1,
+      2,
+      2
+    ],
+    "note": "Un bord de rivière accessible au bord de la route du Portet-d'Aspet. Ce n'est pas dingue, mais on peut facilement s'y tremper les pieds, et remonter facilement et agréablement la rivière ombragée."
+  },
+  {
+    "id": "chemin-du-paradis",
+    "name": "Chemin du Paradis",
+    "lat": 42.910058,
+    "lng": 0.704151,
+    "r": [
+      2,
+      3,
+      3,
+      1,
+      3,
+      4
+    ],
+    "note": "Petit chemin agréable et facile qui part du bout de Lez. Très peu fréquenté. C'est bien frais et assez joli, on croise plusieurs petites cascades. Le ruisseau n'est pas évident d'accès et il n'y a pas de vraies vasques baignables. En 10mn de marche, on arrive, juste après l'ancien moulin rénové, à un champ un peu ensoleillé, où le bord de rivière est un peu accessible.\n\nC'est un bon endroit de petite balade fraîche et possiblement de pique-nique, pas un vrai spot de baignade."
+  },
+  {
+    "id": "confluent-bouigane-lez-audressein",
+    "name": "Confluent Bouigane-Lez à Audressein",
+    "lat": 42.93005,
+    "lng": 1.023915,
+    "r": [
+      2,
+      2,
+      2,
+      3,
+      4,
+      4
+    ],
+    "note": "Joli coin de verdure à Audressein, avec pas mal d'ombre. Curieusement pas tant de monde alors que c'est vraiment joli et agréable. Baignade marquée comme interdite mais on s'est baignés à côté du maire l'été 2026 et cela ne semblait lui poser aucun problème. Le confluent est pratique : eau très basse dans la Bouigane pour tremper les pieds et jouer en toute sécurité pour les enfants, eau plus haute avec des courants dans le Lez pour s'immerger vraiment et nager pour les adultes."
+  },
+  {
+    "id": "gouffre-de-la-saoule",
+    "name": "Gouffre de la Saoule",
+    "lat": 42.95654,
+    "lng": 0.55896,
+    "r": [
+      4,
+      4,
+      2,
+      3,
+      3,
+      3
+    ],
+    "note": "Très bel endroit, un peu fréquenté en été, pas tant que ça mais si petit qu'on se sent vite à l'étroit. On peut passer sous l'arche à des niveaux très différents d'eau (normalement bien haute, mais lors du caniculaire été 2026 on passait à pied), puis accéder à une cascade devant lequel se trouve un laquet, dans le gouffre proprement dit, magnifique. En contrebas de l'arche, le lit de la rivière continue ou peut être asséché en été. C'est très beau aussi, et on peut se balader de rocher en rocher."
+  },
+  {
+    "id": "lac-de-bareilles",
+    "name": "Lac de Bareilles",
+    "lat": 42.8601,
+    "lng": 0.4601,
+    "r": [
+      4,
+      2,
+      1,
+      2,
+      3,
+      2
+    ],
+    "note": "Joli lac par lequel on accède par une balade raisonnable depuis le port de Balès. Pas mal de monde en été. Baignade théoriquement interdite mais jouable, ceci dit parfois le garde ONF tourne."
+  },
+  {
+    "id": "lac-de-gery",
+    "name": "Lac de Géry",
+    "lat": 42.92411,
+    "lng": 0.67583,
+    "r": [
+      1,
+      1,
+      1,
+      4,
+      4,
+      4
+    ],
+    "note": "Aucune ombre et pas très beau de mon point de vue (sauf pour la vue sur le pic du Gar)."
+  },
+  {
+    "id": "lac-de-saint-pe",
+    "name": "Lac de Saint-Pé-d’Ardet",
+    "lat": 42.9879461,
+    "lng": 0.6726339,
+    "r": [
+      3,
+      2,
+      1,
+      4,
+      4,
+      4
+    ],
+    "note": "Est-il besoin de faire un commentaire ?"
+  },
+  {
+    "id": "lac-de-touille",
+    "name": "Lac de Touille",
+    "lat": 43.083455,
+    "lng": 0.95971,
+    "r": [
+      2,
+      2,
+      1,
+      4,
+      4,
+      4
+    ],
+    "note": "Joli lac dont on peut faire le tour pour une petite balade. Grande zone ombragée près du parking. Baignade franchement agréable et des zones à faible profondeur pour les enfants. Très pratiquement placé à mi-chemin entre Saint-Pé et Saint-Girons."
+  },
+  {
+    "id": "lacs-de-venasque",
+    "name": "Lacs de Vénasque",
+    "lat": 42.6973,
+    "lng": 0.6386,
+    "r": [
+      4,
+      3,
+      1,
+      2,
+      1,
+      1
+    ],
+    "note": "Beaux lacs d'altitude, mais dans un coin bien fréquenté en été. On peut se baigner, et c'est moins frais qu'on ne pourrait le croire. Mais c'est sans doute interdit et il y a un refuge juste à côté..."
+  },
+  {
+    "id": "ourse-a-sarp",
+    "name": "Portion d’Ourse à Sarp",
+    "lat": 43.01405,
+    "lng": 0.59227,
+    "r": [
+      2,
+      3,
+      3,
+      3,
+      4,
+      4
+    ],
+    "note": "Endroit très facile d'accès en se garant à 43.0138, 0.5912 et en suivant le sentier qui mène en 200m à un bord d'Ourse légèrement aménagé. Il y a une grande vasque qui permet de se baigner. On peut remonter la rivière en amont ou en aval et c'est joli des deux côtés. On peut aussi se poser sur la rive opposée, plus ombragée."
+  },
+  {
+    "id": "passerelle-des-illeres",
+    "name": "Passerelle des Illères",
+    "lat": 42.8719,
+    "lng": 0.7817,
+    "r": [
+      3,
+      4,
+      4,
+      2,
+      2,
+      3
+    ],
+    "note": "Il faut se garer sur la route de Labach de Melles à 42.8733, 0.7804 et descendre à pied en prenant le sentier assez raide et pas toujours très net. On arrive à une passerelle qui devance un petit barrage hydroélectrique. En amont, c'est très bien : il y a une berge caillouteuse immédiatement et plus en amont, de nombreux espaces plats qui bordent la rivière.\nToutefois, ce lieu est sans doute à réserver aux moments d'étiage : c'était assez idyllique mi-août 2026, après un été très peu pluvieux. Quand il y a du débit, c'est sans doute impraticable."
+  },
+  {
+    "id": "plan-des-grauers",
+    "name": "Plan des Grauers",
+    "lat": 42.81903,
+    "lng": 0.83987,
+    "r": [
+      4,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "note": "La balade du plan des Grauers est en forêt, un peu raide mais assez courte. On arrive au plan des Grauers, joli plateau d'altitude traversé par un ruisseau. Le paysage est très beau et surtout très sauvage, il n'y a personne même en plein été.\nLe ruisseau est accessible, et une belle vasque se trouve au moment où le sentier le rejoint, sur la droite. Ce n'est pas immense, mais on peut bien s'immerger.\nBeau lieu de pique-nique ombragé en allant tout au bout du plateau, au-dessus de la passerelle à gauche."
+  },
+  {
+    "id": "plan-eau-cabanac-cazaux",
+    "name": "Aire du Job de Cabanac-Cazaux",
+    "lat": 43.033508,
+    "lng": 0.741198,
+    "r": [
+      2,
+      3,
+      2,
+      3,
+      4,
+      4
+    ],
+    "note": "Pas mal d'eau quand ça coule. En période de sécheresse, se baigner vraiment devient impossible.\n\nOn peut longer la rivière les pieds dans l'eau vers le nord ou vers le sud, et des deux côtés c'est beau, sauvage et assez facile d'accès (même en passant le barrage au nord).\n\nGénéralement peu fréquenté alors que très facile d'accès. Beaucoup d'ombre."
+  },
+  {
+    "id": "pont-de-carrasclet",
+    "name": "Pont de Carrasclet",
+    "lat": 42.864176307225556,
+    "lng": 0.7929106566810201,
+    "r": [
+      3,
+      4,
+      4,
+      3,
+      2,
+      3
+    ],
+    "note": "Sur la route de Melles à Labach, il faut se garer au niveau du numéro 1110 (plusieurs places), et descendre par le chemin qui longe la maison. C'est pentu, mais assez court et bien tracé.\n\nOn arrive au pont du Carrasclet, joli pont de pierre assez haut au-dessus de la rivière. Juste en-dessous, on peut vraiment se baigner car la rivière se resserre entre les rochers. Plus en amont, il y a des bords de rivière assez plats, où l'on peut aisément aller dans l'eau. Un peu d'herbe ici ou là sous les arbres, mais pas très plate ou grasse. Les alentours sont beaux, sans doute rarement fréquentés. Plus un lieu pour s'amuser dans la rivière et les environs que pour du farniente."
+  },
+  {
+    "id": "pont-romain-de-generest",
+    "name": "Pont romain de Générest",
+    "lat": 43.0479,
+    "lng": 0.5214,
+    "r": [
+      2,
+      3,
+      4,
+      3,
+      2,
+      2
+    ],
+    "note": "Le grandiose pont romain n'est pas mal, mais le lieu réellement baignable est plus en aval. Il faut se garer sur la route et descendre dans le champ, et viser le coin en diagonale où la forêt commence, au niveau du ruisseau. En le continuant par là, on arrive en 5mn à de grandes vasques baignables et jolies."
+  },
+  {
+    "id": "portion-sauvage-job-izaut-juzet",
+    "name": "Portion sauvage et rétrécie du Job entre Izaut et Juzet",
+    "lat": 42.9931,
+    "lng": 0.75067,
+    "r": [
+      4,
+      4,
+      4,
+      3,
+      1,
+      1
+    ],
+    "note": "Très bel endroit du Job, mais pas facile d'accès. Il faut soit descendre via un joli mais peu tracé sentier depuis la route Cazaunous-Arbon, en suivant l'affluent du Job, puis en prenant à gauche au bout ; soit remonter depuis la cascade de la Bouche (pas testé).\nA cet endroit, al rivière se resserre entre deux parois sur une dizaine de mètres, si bien qu'il faut nager. C'est très joli et étonnant. Toute la portion de rivière est très sauvage, et plutôt plate donc praticable."
+  },
+  {
+    "id": "riviere-marignac",
+    "name": "Rivière de Saint-Martin à Marignac",
+    "lat": 42.89937,
+    "lng": 0.66534,
+    "r": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "note": "Se garer sur la piste et non aux tables de pique-nique car le virage est difficile à passer en voiture. Depuis la passerelle en métal, plusieurs vasques pour se baigner en contrehaut, donc une assez vaste. Très frais. Malheureusement, il y a des taons l'été. Spot d'ail des ours au printemps."
+  },
+  {
+    "id": "ru-d-enfer",
+    "name": "Ru d'enfer",
+    "lat": 42.7255,
+    "lng": 0.5458,
+    "r": [
+      4,
+      3,
+      2,
+      1,
+      1,
+      1
+    ],
+    "note": "Au Ru d'enfer, on peut se tremper les pieds dans l'eau glaciale qui arrive de la montagne. Lieu toutefois franchement fréquenté à la belle saison. Un bon endroit pour se poser et pique-niquer est l'île entre les deux bras de rivière, assez cachée et ombragée."
+  },
+  {
+    "id": "ruisseau-val-de-toran",
+    "name": "Ruisseau du val de Toran",
+    "lat": 42.8248,
+    "lng": 0.7745,
+    "r": [
+      3,
+      4,
+      4,
+      2,
+      2,
+      1
+    ],
+    "note": "Plusieurs endroits du val de Toran sont accessibles en voiture pour se baigner, mais celui-ci est le meilleur que je connaisse. En se garant à 42.8251, 0.7772, on peut passer le pont puis redescendre le ruisseau. Là, on peut faire une remontée de ruisseau pas évidente, mais jolie et amusante."
+  },
+  {
+    "id": "vallee-du-riberot",
+    "name": "Vallée du Riberot",
+    "lat": 42.8241,
+    "lng": 1.04,
+    "r": [
+      3,
+      4,
+      2,
+      2,
+      3,
+      3
+    ],
+    "note": "La vallée du Riberot est très fréquentée, mais on peut un peu éviter la foule en prenant le sentier de la cascade de Nérech pendant une quinzaine de minutes. Au niveau des passerelles, il y a un très grand espace où le Riberot se scinde en plusieurs bras, et où l'on peut facilement se tremper les pieds et trouver de l'ombre et quelques vasques."
+  },
+  {
+    "id": "vasque-sous-route-cazaunous-arbon",
+    "name": "Vasque sous la route Cazaunous-Arbon",
+    "lat": 42.9938,
+    "lng": 0.7426,
+    "r": [
+      2,
+      3,
+      4,
+      2,
+      2,
+      2
+    ],
+    "note": "En se garant à l'endroit de la route Cazaunous-Arbon où la route traverse la rivière (plusieurs places), remonter la route côté Cazaunous, puis prendre un sentier qui descend nettement à gauche. Il mène en 5mn à une belle vasque dans laquelle coule une cascade. Le lieu est sauvage et bien joli. A réserver aux moments où les ruisseaux coulent bien, sinon ce sera à sec.\nOn peut ensuite descendre l'affluent et rejoindre le Job par un sentier curieux et joli, mais peu évident."
+  },
+  {
+    "id": "canyon-darlos",
+    "name": "Canyon d’Arlos",
+    "lat": 42.881989,
+    "lng": 0.710081,
+    "r": [],
+    "note": "Depuis Arlos, un sentier remonte un torrent raide qui forme un petit canyon, si je ne confonds pas."
+  },
+  {
+    "id": "ourse-de-ferrere",
+    "name": "Ourse de Ferrère",
+    "lat": 42.954747,
+    "lng": 0.545037,
+    "r": [],
+    "note": "Un peu avant le village, il y a une portion où le ruisseau s’éloigne de la route."
+  },
+  {
+    "id": "maison-des-sources-et-environs",
+    "name": "Maison des sources et environs",
+    "lat": 42.964785,
+    "lng": 0.571551,
+    "r": [],
+    "note": "Accès à la rivière à la Maison des sources, mais il y a des horaires d’ouverture ; apparemment la rivière est libre d’accès. Le tronçon d’Ourse depuis le village de Mauléon semble prometteur."
+  },
+  {
+    "id": "portion-dourse-pres-de-bramevaque",
+    "name": "Portion d’Ourse près de Bramevaque",
+    "lat": 42.98327,
+    "lng": 0.578481,
+    "r": [],
+    "note": "Un méandre de l’Ourse s’éloigne de la route pendant environ 500m."
+  },
+  {
+    "id": "vers-la-source-du-job",
+    "name": "Vers la source du Job",
+    "lat": 42.984124,
+    "lng": 0.740124,
+    "r": [],
+    "note": "Au sud de la scierie au pied du col des Ares, le Job part dans un thalweg sauvage et raide. Bonne exploration en vue !"
+  },
+  {
+    "id": "job-entre-la-moulette-et-le-confluent-du-ruisseau-darbon",
+    "name": "Le Job entre la Moulette et le confluent du ruisseau d’Arbon",
+    "lat": 42.988746,
+    "lng": 0.741787,
+    "r": [],
+    "note": "Portion plutôt plane et sans route à proximité du Job."
+  },
+  {
+    "id": "cascade-de-la-bouche",
+    "name": "Cascade de la Bouche",
+    "lat": 43.00328052248098,
+    "lng": 0.7533036595812538,
+    "r": [],
+    "note": "Lieu assez connu de bord de rivière et de pique-nique près d’Izaut. La fois où j’y étais allé, c’était assez cassocialisé. Peut-être pas de chance, à retester. La cascade est cependant artificielle."
+  },
+  {
+    "id": "garonne-hypothese-1",
+    "name": "Lieu de baignade de Garonne - hypothèse 1",
+    "lat": 43.04516198271651,
+    "lng": 0.5630768509200239,
+    "r": [],
+    "note": "Hypothèse 1 pour le lieu de bord de Garonne dont m’a parlé Lucas. J’y suis déjà allé avec les enfants, mais je me suis peut-être arrêté trop tôt : continuer pour voir où ça mène ?"
+  },
+  {
+    "id": "garonne-hypothese-2",
+    "name": "Lieu de baignade de Garonne - hypothèse 2",
+    "lat": 43.055482037754906,
+    "lng": 0.5606016723428744,
+    "r": [],
+    "note": "Hypothèse 1 pour le lieu de bord de Garonne dont m’a parlé Lucas. Apparemment on peut s’y garer en voiture. C’est plus probablement cet endroit."
+  },
+  {
+    "id": "cascade-de-la-bouche-la-vraie",
+    "name": "Cascade de la Bouche - la vraie ?",
+    "lat": 43.021516945307425,
+    "lng": 0.7478141271963578,
+    "r": [],
+    "note": "Le lieu indiqué comme tel sur Maps est mal placé, peut-être, ou en mêle deux qui se ressemblent par certains aspects. Il faut prendre la route qui mène au château puis la quitter et suivre un pré. Lucas connaît, redemander au besoin. Le point gps a été placé en gros."
+  }
+]
